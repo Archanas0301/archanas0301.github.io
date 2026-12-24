@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
 <title>Archana Swaminathan — Banking Operations Analyst, Credit Card Analyst &amp; Business Analyst</title>
-<meta name="description" content="Portfolio of Archana Swaminathan from Chennai: 9 months of banking operations experience at HCL Technologies, MSc Mathematics (2023), and the CardShield 360 credit card analytics project. Banking Operations Analyst open to Credit Card Analyst and Business Analyst roles. Also learning Artificial Intelligence &amp; Machine Learning with Edunet Foundation (2026).">
+<meta name="description" content="Archana Swaminathan is a Banking Operations Analyst from Chennai with experience at HCL Technologies, where she handled 40+ credit card transactions a day with 99%+ accuracy and received the Emerging Performer award. MSc Mathematics (2023). Creator of CardShield 360, a credit card analytics project. Open to Credit Card Analyst and Business Analyst roles.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
@@ -1084,7 +1084,7 @@ body .proof-strip .kpi-row{margin:0}
 }
 
 
-/* ---- what I do (plain-language summary) ---- */
+/* ---- experience at HCL Technologies ---- */
 .whatido{margin:22px 0 2px;border:1px solid var(--line);border-radius:var(--r-lg);padding:24px;background:var(--surface);box-shadow:var(--shadow-sm);color:var(--ink)}
 .whatido h2{font-family:"Libre Franklin",system-ui,sans-serif;font-size:clamp(1.5rem,3vw,2rem);margin:0 0 6px;color:var(--ink)}
 .whatido .whatido-sub{margin:0 0 16px;line-height:1.6;color:var(--muted);max-width:46em}
@@ -1151,7 +1151,7 @@ body .proof-strip .kpi-row{margin:0}
 .caption{bottom:76px}
 .presenter-tag{background:#eed3a1;color:#171208;border:0;letter-spacing:.1em}
 /* recruiter summary */
-.recruiter{margin:22px 0 2px;border:2px solid var(--ink);border-radius:var(--r-lg);padding:24px;background:var(--surface);color:var(--ink);box-shadow:var(--shadow-sm)}
+.recruiter{margin:22px 0;border:2px solid var(--ink);border-radius:var(--r-lg);padding:24px;background:var(--surface);color:var(--ink);box-shadow:var(--shadow-sm)}
 .recruiter h2{font-family:"Libre Franklin",system-ui,sans-serif;font-size:clamp(1.4rem,2.8vw,1.9rem);margin:0 0 4px;color:var(--ink)}
 .recruiter .rec-sub{margin:0 0 18px;color:var(--muted);line-height:1.55}
 .rec-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
@@ -1209,6 +1209,168 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
   .vdual .vcard{padding:14px 16px}
   .vcontact{padding:17px}.vcontact a{padding:10px 13px;margin-top:8px}
 }
+
+/* ================= FRONT-PAGE PHOTO =================
+   Archana's half-size standing photo sits on the right of the hero,
+   shown in full (no fade mask, no crop): the frame matches the
+   photo's own 1376x1552 ratio. The White/Black toggle cross-fades
+   between the white-background and black-background versions. */
+body .hero{align-items:center}
+body .hero-visual{width:100%;max-width:520px;justify-self:end}
+body .hero .portrait-card{
+  margin:0;border-radius:24px;overflow:hidden;
+  border:1px solid rgba(0,0,0,.18);background:#ffffff;
+  box-shadow:0 24px 56px rgba(0,0,0,.18);
+}
+body.black-mode .hero .portrait-card{border-color:rgba(255,255,255,.32);background:#0a0a0a;box-shadow:0 24px 56px rgba(0,0,0,.65)}
+body .hero .standing-stack{
+  aspect-ratio:1376/1552;height:auto;max-height:none;width:100%;
+  -webkit-mask-image:none;mask-image:none;background:#ffffff;
+}
+body.black-mode .hero .standing-stack{background:#0a0a0a}
+body .hero .standing-img{object-fit:cover;object-position:center center}
+body:not(.black-mode) .hero .standing-pro,
+body.black-mode .hero .standing-black{opacity:1;transform:none}
+@media (max-width:900px){
+  /* Photo moves up into the first screen, right-aligned, right after
+     the name and role — before the paragraph, toggle and buttons. */
+  body .hero{display:flex;flex-direction:column;align-items:stretch;gap:0;padding-top:20px}
+  body .hero-copy{display:contents}
+  body .hero .hero-chip{order:1;align-self:flex-start}
+  body .hero .hero-name{order:2}
+  body .hero .iam{order:3;margin-bottom:14px}
+  body .hero-visual{order:4;width:min(78%,400px);max-width:400px;margin:2px 0 20px auto;justify-self:auto}
+  body .hero .hero-lede{order:5}
+  body .hero .theme-toggle{order:6}
+  body .hero .hero-ctas{order:7}
+}
+@media (max-width:760px){
+  body .hero{min-height:0}
+  body .hero-visual{width:min(76%,340px)}
+}
+
+/* ================= CLEAN FRONT PAGE =================
+   Simple and spacious: name, role, intro, White/Black toggle and
+   buttons on the left; Archana's photo on the right. The recruiter
+   summary is its own full-width section below the front page. */
+body .hero{
+  grid-template-columns:1.05fr .95fr;
+  gap:clamp(40px,5vw,72px);
+  align-items:center;
+  min-height:0;
+  padding:clamp(44px,7vh,72px) 0 clamp(40px,6vh,60px);
+}
+body .hero-copy{min-width:0;max-width:600px}
+body .hero-chip{margin-bottom:26px}
+body .hero .hero-name{font-size:clamp(3.2rem,5.6vw,4.8rem);margin-bottom:16px}
+body .hero .iam{font-size:clamp(1.55rem,2.7vw,2.15rem);margin-bottom:22px}
+body .hero .hero-lede{font-size:clamp(1.05rem,1.6vw,1.18rem);line-height:1.7;max-width:32em}
+body .hero .theme-toggle{margin-top:34px}
+body .hero .hero-ctas{margin-top:26px}
+body .hero-visual{position:static;width:100%;max-width:500px;justify-self:end}
+body .recruiter{margin:6px 0 30px;padding:30px}
+body .recruiter h2{font-size:clamp(1.5rem,2.8vw,2rem)}
+body .recruiter .rec-sub{margin-bottom:20px;max-width:52em}
+body .rec-grid{grid-template-columns:repeat(5,1fr);gap:14px}
+body .rec-item{padding:18px;min-width:0}
+body .rec-item a{overflow-wrap:anywhere}
+@media (max-width:1024px){
+  body .rec-grid{grid-template-columns:repeat(3,1fr)}
+  body .rec-item:last-child{grid-column:span 2}
+}
+@media (max-width:900px){
+  body .hero{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:30px 0 40px}
+  body .hero-copy{display:contents}
+  body .hero .hero-chip{order:1;align-self:flex-start;margin-bottom:20px}
+  body .hero .hero-name{order:2}
+  body .hero .iam{order:3;margin-bottom:18px}
+  body .hero-visual{order:4;width:min(82%,420px);max-width:420px;margin:4px auto 26px;justify-self:auto}
+  body .hero .hero-lede{order:5}
+  body .hero .theme-toggle{order:6;margin-top:26px}
+  body .hero .hero-ctas{order:7}
+}
+@media (max-width:760px){
+  body .recruiter{padding:22px 18px}
+  body .rec-grid{grid-template-columns:1fr 1fr}
+  body .rec-item:last-child{grid-column:1 / -1}
+  body .hero-visual{width:min(86%,360px)}
+}
+@media (max-width:520px){
+  body .rec-grid{grid-template-columns:1fr}
+  body .rec-item:last-child{grid-column:auto}
+}
+
+/* ================= FRONT PAGE: SUMMARY LEFT, PHOTO RIGHT =================
+   The front page always opens side by side: the summary/intro wording
+   in the left column and Archana's photo in the right column, aligned
+   to the right edge — never centred in the middle. The two columns
+   stay side by side through tablet widths; they only stack on narrow
+   phones, where the photo still sits against the right edge. */
+body .hero{
+  display:grid;
+  grid-template-columns:minmax(0,1.08fr) minmax(240px,.92fr);
+  gap:clamp(32px,4.5vw,64px);
+  align-items:center;
+  text-align:left;
+}
+body .hero-copy{
+  display:block;
+  justify-self:start;
+  text-align:left;
+  min-width:0;
+  max-width:600px;
+}
+body .hero-visual{
+  justify-self:end;
+  align-self:center;
+  width:100%;
+  max-width:520px;
+  margin:0 0 0 auto;
+}
+body .hero .portrait-card{width:100%;margin:0}
+
+/* Tablet: keep summary left / photo right, just scale the type down. */
+@media (min-width:641px) and (max-width:1024px){
+  body .hero{
+    grid-template-columns:minmax(0,1.1fr) minmax(240px,.9fr);
+    gap:clamp(24px,3.5vw,40px);
+    padding:clamp(34px,5vh,52px) 0 clamp(34px,5vh,48px);
+  }
+  body .hero-chip{margin-bottom:20px;font-size:.78rem}
+  body .hero .hero-name{font-size:clamp(2.55rem,5.4vw,3.7rem);margin-bottom:14px}
+  body .hero .iam{font-size:clamp(1.3rem,2.9vw,1.8rem);margin-bottom:18px}
+  body .hero .hero-lede{font-size:1rem;line-height:1.62}
+  body .hero .theme-toggle{width:min(400px,100%);margin-top:26px}
+  body .hero .theme-toggle button{min-height:54px;font-size:1rem}
+  body .hero-ctas{margin-top:20px;gap:9px}
+  body .hero-ctas .btn{min-height:46px;padding:11px 17px;font-size:.92rem}
+  body .hero-visual{max-width:460px}
+}
+
+/* Narrow phones only: stack, summary first, photo against the right edge. */
+@media (max-width:640px){
+  body .hero{
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    gap:0;
+    padding:28px 0 38px;
+  }
+  body .hero-copy{display:contents}
+  body .hero .hero-chip{order:1;align-self:flex-start;margin-bottom:20px}
+  body .hero .hero-name{order:2}
+  body .hero .iam{order:3;margin-bottom:16px}
+  body .hero .hero-lede{order:4}
+  body .hero-visual{
+    order:5;
+    align-self:flex-end;
+    width:min(84%,360px);
+    max-width:360px;
+    margin:24px 0 6px auto;
+  }
+  body .hero .theme-toggle{order:6;margin-top:24px}
+  body .hero .hero-ctas{order:7}
+}
 </style>
 </head>
 <body>
@@ -1233,20 +1395,20 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
   <!-- ================= FRONT PAGE / PROFILE ================= -->
   <section class="hero" id="profile" aria-label="Profile">
     <div class="hero-copy">
-      <span class="hero-chip"><span class="pulse-dot" aria-hidden="true"></span> Open to Credit Card and Business Analyst roles</span>
+      <span class="hero-chip"><span class="pulse-dot" aria-hidden="true"></span> Open to Credit Card Analyst and Business Analyst roles</span>
       <h1 class="hero-name">Hi, I’m <em>Archana.</em></h1>
       <p class="iam">I am a
         <span class="role-pill" id="rolePill" aria-hidden="true"><span id="roleText">Banking Operations Analyst</span></span>
         <span class="sr-only">Banking Operations Analyst, Business Analyst, UI/UX Designer and AI &amp; ML Learner</span>
       </p>
-      <p class="hero-lede">I am Archana Swaminathan from Chennai. I worked as a <b>Banking Operations Analyst at HCL Technologies for 9 months</b> and I have an <b>MSc in Mathematics (2023)</b>. I am looking for a <b>Credit Card Analyst or Business Analyst</b> role at a leading global bank.</p>
+      <p class="hero-lede">I am Archana Swaminathan, a <b>Banking Operations Analyst</b> from Chennai. At <b>HCL Technologies</b>, I handled <b>40+ credit card transactions a day with 99%+ accuracy</b> and received the <b>Emerging Performer</b> award. With an <b>MSc in Mathematics (2023)</b>, I am now seeking a <b>Credit Card Analyst or Business Analyst</b> role at a leading global bank.</p>
       <div class="segmented hero-toggle theme-toggle" role="group" aria-label="Choose white theme or black theme">
         <button type="button" id="modeWhiteHero" class="active" aria-pressed="true" title="White theme — natural photo on a white background"><span aria-hidden="true">☀</span> White</button>
         <button type="button" id="modeBlackHero" aria-pressed="false" title="Black theme — natural photo on a black background"><span aria-hidden="true">☾</span> Black</button>
       </div>
       <div class="hero-ctas">
         <button type="button" class="btn btn-primary" data-watch><span aria-hidden="true">▶</span> Watch my 1-minute portfolio</button>
-        <a class="btn btn-ghost" href="#cardshield">See my CardShield 360 project</a>
+        <a class="btn btn-ghost" href="#cardshield">View my CardShield 360 project</a>
         <a class="btn btn-text" href="#contact">Contact me →</a>
       </div>
     </div>
@@ -1260,47 +1422,45 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
     </div>
   </section>
 
-  <!-- proof strip: kept off the front page, first thing below it -->
-  <section class="proof-strip" aria-label="Highlights and certification">
-    <p class="cert-badge"><span aria-hidden="true">✦</span><span class="cert-text"><b>UI/UX Certification — FITA Institute (2025)</b><br>I design clear dashboards that are easy for a team to read and use.</span></p>
-    <dl class="kpi-row">
-      <div class="kpi"><dt>Work completed each day</dt><dd>40+</dd><small>credit card transactions handled daily at HCL Technologies</small></div>
-      <div class="kpi"><dt>Accuracy</dt><dd>99%+</dd><small>accurate work, completed within the required time</small></div>
-      <div class="kpi"><dt>Award at HCL</dt><dd>★ Emerging Performer</dd><small>recognised for my work on the Bank of Ireland process</small></div>
-      <div class="kpi"><dt>Main tools I use</dt><dd>TSYS · Python</dd><small>Advanced Excel · Power BI</small></div>
-    </dl>
-  </section>
-
-
-
-  <!-- ================= RECRUITER SUMMARY ================= -->
+  <!-- Recruiter summary: full-width section below the front page -->
   <section class="recruiter" aria-label="Recruiter summary">
     <span class="section-num">For recruiters</span>
     <h2>Recruiter summary — everything in 30 seconds</h2>
-    <p class="rec-sub">Who I am, what I have done, my proof, my project, and how to contact me. The 1-minute video below explains the same points with voice and captions.</p>
+    <p class="rec-sub">My key points in writing: the role I am seeking, my experience, my results, my project, and how to contact me.</p>
     <div class="rec-grid">
-      <div class="rec-item"><small>Role I want</small><b>Credit Card Analyst or Business Analyst</b><span>At a leading global bank. Based in Chennai.</span></div>
-      <div class="rec-item"><small>My experience</small><b>Banking Operations Analyst — HCL Technologies</b><span>9 months (Feb–Sep 2024): card transactions, reconciliation, exceptions, disputes.</span></div>
-      <div class="rec-item"><small>My proof</small><b>40+ transactions a day · 99%+ accuracy</b><span>Emerging Performer award, Bank of Ireland process. MSc Mathematics (2023).</span></div>
-      <div class="rec-item"><small>My project</small><b>CardShield 360</b><span>Python, Google Colab, Kaggle, GitHub, Streamlit — spots unusual card patterns for fraud monitoring.</span></div>
+      <div class="rec-item"><small>Role I am seeking</small><b>Credit Card Analyst or Business Analyst</b><span>At a leading global bank. Based in Chennai.</span></div>
+      <div class="rec-item"><small>My experience</small><b>Banking Operations Analyst — HCL Technologies</b><span>Credit card transactions, payment verification, reconciliation, exception investigation, and dispute support.</span></div>
+      <div class="rec-item"><small>My results</small><b>40+ transactions a day · 99%+ accuracy</b><span>Emerging Performer award for the Bank of Ireland process. MSc Mathematics (2023).</span></div>
+      <div class="rec-item"><small>My project</small><b>CardShield 360</b><span>Built with Python, Google Colab, Kaggle, GitHub, and Streamlit to identify unusual card patterns and support fraud monitoring.</span></div>
       <div class="rec-item"><small>Contact me</small><b><a href="tel:+916369678993">+91 63696 78993</a></b><span><a href="mailto:archusairam18@gmail.com">archusairam18@gmail.com</a><br><a href="https://www.linkedin.com/in/archans1620" target="_blank" rel="noopener">LinkedIn: archans1620</a></span></div>
     </div>
   </section>
 
-  <!-- ================= WHAT I DO ================= -->
-  <section class="whatido" aria-label="What I do">
-    <span class="section-num">In simple words</span>
-    <h2>What I do</h2>
-    <p class="whatido-sub">At HCL Technologies, I worked on live credit card and banking operations. My daily work was:</p>
+  <!-- proof strip: key results below the front page -->
+  <section class="proof-strip" aria-label="Highlights and certification">
+    <p class="cert-badge"><span aria-hidden="true">✦</span><span class="cert-text"><b>UI/UX Certification — FITA Institute (2025)</b><br>I design clear dashboards that are easy for teams to read and use.</span></p>
+    <dl class="kpi-row">
+      <div class="kpi"><dt>Transactions a day</dt><dd>40+</dd><small>credit card transactions handled daily at HCL Technologies</small></div>
+      <div class="kpi"><dt>Accuracy</dt><dd>99%+</dd><small>with work completed on time</small></div>
+      <div class="kpi"><dt>Award</dt><dd>★ Emerging Performer</dd><small>for my work on the Bank of Ireland process at HCL Technologies</small></div>
+      <div class="kpi"><dt>Core tools</dt><dd>TSYS · Python</dd><small>Advanced Excel · Power BI</small></div>
+    </dl>
+  </section>
+
+  <!-- ================= EXPERIENCE AT HCL TECHNOLOGIES ================= -->
+  <section class="whatido" aria-label="My experience at HCL Technologies">
+    <span class="section-num">Experience</span>
+    <h2>My experience at HCL Technologies</h2>
+    <p class="whatido-sub">As a Banking Operations Analyst, I worked in live credit card and banking operations. My daily responsibilities included:</p>
     <ul>
-      <li><b>Process and check credit card transactions</b> — make sure each transaction is correct.</li>
-      <li><b>Verify payments</b> — confirm payments are correct before they are completed.</li>
-      <li><b>Reconcile accounts</b> — match records and check that balances agree.</li>
-      <li><b>Investigate exceptions and discrepancies</b> — find why a record does not match and fix the problem.</li>
-      <li><b>Support dispute handling</b> — help review customer disputes and the evidence for them.</li>
-      <li><b>Watch for fraud risk</b> — notice unusual transaction patterns and raise concerns early.</li>
-      <li><b>Follow risk and compliance controls</b> — complete every task using the bank’s required checks and rules.</li>
-      <li><b>Use data to explain problems</b> — use Excel, Python and Power BI to study patterns and support decisions.</li>
+      <li><b>Processed and checked credit card transactions</b> to ensure each one was correct.</li>
+      <li><b>Verified payments</b> before they were completed.</li>
+      <li><b>Reconciled accounts</b> by matching records and confirming that balances agreed.</li>
+      <li><b>Investigated exceptions and discrepancies</b> to find and resolve mismatches.</li>
+      <li><b>Supported dispute handling</b> by reviewing customer disputes and supporting evidence.</li>
+      <li><b>Monitored fraud risk</b> by identifying unusual transaction patterns and raising concerns early.</li>
+      <li><b>Followed risk and compliance controls</b> for every task.</li>
+      <li><b>Used data to explain problems</b>, applying Excel, Python, and Power BI to study patterns and support decisions.</li>
     </ul>
   </section>
 
@@ -1309,14 +1469,14 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
     <div class="section-head">
       <span class="section-num">Explore my portfolio</span>
       <h2 class="section-title">Choose a section <em>to read next</em></h2>
-      <p class="section-sub">There are four sections below: my project, market charts, recent news, and my certificates. Move your mouse over a door, or tap it, to open that section.</p>
+      <p class="section-sub">Explore four areas: my project, market charts, recent news, and my certifications. Hover over a door, or tap it, to open a section.</p>
     </div>
     <div class="door-grid">
       <a class="door door-gold" href="#cardshield" aria-label="Open the CardShield 360 door">
         <span class="door-frame">
           <span class="door-inside">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="M9 12l2 2 4-4.5"/></svg>
-            <b>CardShield 360</b><small>My main project: I analysed credit card transaction data to spot unusual patterns.</small><span class="open">Go to my project →</span>
+            <b>CardShield 360</b><small>My main project: credit card data analysis to identify unusual patterns.</small><span class="open">View my project →</span>
           </span>
           <span class="door-panel" aria-hidden="true"></span>
         </span>
@@ -1326,7 +1486,7 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
         <span class="door-frame">
           <span class="door-inside">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/><path d="M4 13l5-4 4 3 6-6"/></svg>
-            <b>Stocks &amp; Markets</b><small>How I read trend, candlestick and volume charts.</small><span class="open">Go to market charts →</span>
+            <b>Stocks &amp; Markets</b><small>How I read trend, candlestick and volume charts.</small><span class="open">View market charts →</span>
           </span>
           <span class="door-panel" aria-hidden="true"></span>
         </span>
@@ -1336,7 +1496,7 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
         <span class="door-frame">
           <span class="door-inside">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 8h2a1 1 0 0 1 1 1v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 13h7M7 17h4"/></svg>
-            <b>Recent News</b><small>Recent card fraud and dispute news, with dates and sources.</small><span class="open">Go to recent news →</span>
+            <b>Recent News</b><small>Recent card fraud and dispute news, with dates and sources.</small><span class="open">Read recent news →</span>
           </span>
           <span class="door-panel" aria-hidden="true"></span>
         </span>
@@ -1346,7 +1506,7 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
         <span class="door-frame">
           <span class="door-inside">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M8.8 13.5L7 21l5-2.6L17 21l-1.8-7.5"/><path d="M9.6 9l1.8 1.8 3-3.4"/></svg>
-            <b>Certifications</b><small>My FITA UI/UX (2025), Imarticus and Edunet AI &amp; ML (2026) certificates.</small><span class="open">Go to my certificates →</span>
+            <b>Certifications</b><small>My UI/UX and banking operations certifications, plus my current AI &amp; ML learning.</small><span class="open">View my certifications →</span>
           </span>
           <span class="door-panel" aria-hidden="true"></span>
         </span>
@@ -1359,13 +1519,13 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
     <div>
       <span class="section-num">01 · Video portfolio</span>
       <h2 class="section-title">Watch my 1-minute portfolio</h2>
-      <p class="section-sub">Press play: in 58 seconds I explain my profile, my HCL experience, my CardShield 360 project, my AI/ML learning and research, and my certificates. Captions match the voice exactly, and the chapter buttons below jump to any part.</p>
+      <p class="section-sub">Press play for a 55-second introduction to my profile, my experience at HCL Technologies, my CardShield 360 project, my AI/ML learning and research, and my certifications. Captions match the narration exactly; use the chapter buttons to jump to any part.</p>
     </div>
   </div>
 
   <div class="stylebar">
     <div class="stylelabel">Choose the page theme
-      <small>White is the normal view. Black changes the page colours and my standing photo on the front page. The video, words and voice stay the same.</small>
+      <small>White is the default. Black switches the page and the front-page photo to a dark background. The video, text, and narration remain unchanged.</small>
     </div>
     <div class="segmented" role="group" aria-label="Page theme">
       <button type="button" id="modeWhite" class="active" aria-pressed="true"><span aria-hidden="true">☀</span> White</button>
@@ -1379,14 +1539,14 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
       <div class="video-bg" aria-hidden="true">
         <svg viewBox="0 0 1200 300" preserveAspectRatio="none"><path d="M0 250 L160 205 L300 228 L450 150 L600 182 L750 96 L900 128 L1050 52 L1200 30 L1200 300 L0 300 Z" fill="rgba(195,154,91,.16)"/><path d="M0 250 L160 205 L300 228 L450 150 L600 182 L750 96 L900 128 L1050 52 L1200 30" fill="none" stroke="rgba(238,211,161,.55)" stroke-width="3"/></svg>
       </div>
-      <div class="presenter-tag" id="modeBadge">1-MINUTE PORTFOLIO · 0:58</div>
+      <div class="presenter-tag" id="modeBadge">1-MINUTE PORTFOLIO · 0:55</div>
 
       <!-- 1 PROFILE -->
       <article class="scene vscene active" data-chapter="Profile">
         <div class="vcopy">
           <div class="kicker rise">1 · Profile</div>
           <h1 class="rise">Archana<br><em>Swaminathan</em></h1>
-          <p class="lede rise">Banking Operations Analyst from Chennai, with an MSc in Mathematics.</p>
+          <p class="lede rise">Banking Operations Analyst from Chennai with an MSc in Mathematics.</p>
           <div class="roleline rise"><span>Banking Operations Analyst</span><span>Business Analyst</span><span>UI/UX Designer</span><span>AI &amp; ML Learner</span></div>
         </div>
         <div class="vvisual rise" aria-hidden="true">
@@ -1394,8 +1554,8 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
             <div class="id-top"><span class="id-mono">AS</span><div><small class="lbl">Candidate profile</small><h3>Archana Swaminathan</h3><p>Banking Operations Analyst · Chennai</p></div></div>
             <div class="vrows">
               <div class="vrow"><span>Education</span><b>MSc Mathematics (2023)</b></div>
-              <div class="vrow"><span>Experience</span><b>HCL Technologies · 9 months</b></div>
-              <div class="vrow"><span>Looking for</span><b>Credit Card / Business Analyst</b></div>
+              <div class="vrow"><span>Experience</span><b>Banking Operations Analyst, HCL Technologies</b></div>
+              <div class="vrow"><span>Seeking</span><b>Credit Card Analyst / Business Analyst</b></div>
             </div>
           </div>
         </div>
@@ -1404,7 +1564,7 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
       <!-- 2 HCL EXPERIENCE -->
       <article class="scene vscene" data-chapter="HCL Experience">
         <div class="vcopy">
-          <div class="kicker rise">2 · HCL Experience · Feb–Sep 2024</div>
+          <div class="kicker rise">2 · Experience at HCL Technologies</div>
           <h2 class="rise">Credit card operations at <em>HCL Technologies</em></h2>
           <ul class="ticks rise">
             <li>Processed and verified <b>credit card transactions</b></li>
@@ -1426,7 +1586,7 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
         <div class="vcopy">
           <div class="kicker rise">3 · My main project</div>
           <h2 class="rise">CardShield <em>360</em></h2>
-          <p class="lede rise">Analyses card transaction data to spot unusual patterns and support fraud monitoring and dispute review.</p>
+          <p class="lede rise">It analyzes card transaction data to identify unusual patterns and support fraud monitoring and dispute review.</p>
           <div class="chips rise" style="margin-top:16px"><span class="hot">Python</span><span>Google Colab</span><span>Kaggle</span><span>GitHub</span><span>Streamlit</span></div>
         </div>
         <div class="vvisual rise" aria-hidden="true">
@@ -1440,9 +1600,9 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
                 <circle cx="404" cy="20" r="6" fill="#2e9e7b" stroke="#fff" stroke-width="2"/>
               </svg>
               <div class="vdash-rows">
-                <div><span class="dot ok"></span>Normal transactions — no action needed</div>
+                <div><span class="dot ok"></span>Normal transactions — no action required</div>
                 <div><span class="dot warn"></span>Unusual pattern — flagged for review</div>
-                <div><span class="dot risk"></span>Possible fraud — check first</div>
+                <div><span class="dot risk"></span>Possible fraud — review first</div>
               </div>
             </div>
           </div>
@@ -1454,7 +1614,7 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
         <div class="vcopy">
           <div class="kicker rise">4 · AI/ML &amp; Research</div>
           <h2 class="rise">Learning AI/ML.<br><em>Researching card security.</em></h2>
-          <p class="lede rise">Both connect directly to CardShield 360: better fraud detection, and stronger protection for card data.</p>
+          <p class="lede rise">Together, they strengthen CardShield 360 through better fraud detection and stronger protection of card data.</p>
         </div>
         <div class="vvisual rise" aria-hidden="true">
           <div class="vdual">
@@ -1468,7 +1628,7 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
               <span class="vicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15" r="1.6" fill="currentColor"/></svg></span>
               <small class="lbl">Research thesis in preparation</small>
               <h3>Cryptography for Credit Card Security</h3>
-              <p>How cryptography protects card data and prevents fraud. Future goal: PhD.</p>
+              <p>How cryptography protects card data and helps prevent fraud. Long-term goal: a PhD.</p>
             </div>
           </div>
         </div>
@@ -1479,7 +1639,7 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
         <div class="vcopy">
           <div class="kicker rise">5 · Certifications</div>
           <h2 class="rise">Certified in banking<br><em>operations &amp; UI/UX</em></h2>
-          <p class="lede rise">Formal training that supports my live card operations experience and my dashboard design work.</p>
+          <p class="lede rise">Training that complements my hands-on card operations experience and dashboard design skills.</p>
         </div>
         <div class="vvisual rise" aria-hidden="true">
           <div class="vcerts">
@@ -1495,7 +1655,7 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
         <div class="vcopy">
           <div class="kicker rise">6 · Contact</div>
           <h2 class="rise">Ready for my<br><em>next role</em></h2>
-          <p class="lede rise">Credit Card Analyst or Business Analyst at a leading global bank. Please contact me:</p>
+          <p class="lede rise">I am seeking a Credit Card Analyst or Business Analyst role at a leading global bank.</p>
         </div>
         <div class="vvisual rise">
           <div class="vcontact">
@@ -1512,7 +1672,7 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
       <button class="bigplay" id="bigPlay" aria-label="Play 1-minute video portfolio with voice narration">
         <span class="disc"><svg width="34" height="38" viewBox="0 0 34 38" aria-hidden="true"><path d="M2 2 L32 19 L2 36 Z" fill="#1a1206"/></svg></span>
         <span class="lbl">Watch my 1-minute portfolio</span>
-        <span class="sub">58 seconds · voice + captions</span>
+        <span class="sub">55 seconds · voice + captions</span>
       </button>
 
       <div class="controls">
@@ -1527,7 +1687,7 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
           <button id="prevBtn" aria-label="Previous chapter"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4 L9 12 L19 20 Z" fill="#fff"/><rect x="4" y="4" width="3" height="16" fill="#fff"/></svg></button>
           <button id="nextBtn" aria-label="Next chapter"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4 L15 12 L5 20 Z" fill="#fff"/><rect x="17" y="4" width="3" height="16" fill="#fff"/></svg></button>
           <button id="restartBtn" aria-label="Restart from beginning"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a7 7 0 1 1-6.32 4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><path d="M5 3v6h6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          <span class="time" id="timeLabel">0:00 / 0:58</span>
+          <span class="time" id="timeLabel">0:00 / 0:55</span>
           <span class="spacer"></span>
           <span class="chapname" id="chapName">Profile</span>
           <button id="muteBtn" aria-label="Mute or unmute narration">
@@ -1541,6 +1701,7 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
 
   <nav class="chapters" id="chapters" aria-label="Portfolio chapters"></nav>
 
+
   <div class="ticker" aria-label="Topics I follow: stocks and markets, card spending patterns, fraud and risk signs, approval trends, number of disputes, reconciliation checks, and card portfolio results">
     <div class="ticker-label">Topics I follow</div>
     <div class="ticker-viewport" aria-hidden="true">
@@ -1552,10 +1713,10 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
   </div>
 
   <section class="highlights" aria-label="Career highlights">
-    <div class="hl"><small>My education</small><b>MSc Mathematics (2023)</b></div>
-    <div class="hl"><small>My work experience</small><b>HCL Technologies · 9 months</b></div>
-    <div class="hl"><small>My daily work at HCL</small><b>40+ transactions a day · 99%+ accuracy</b></div>
-    <div class="hl"><small>My main project</small><b>CardShield 360 — credit card data analysis</b></div>
+    <div class="hl"><small>Education</small><b>MSc Mathematics (2023)</b></div>
+    <div class="hl"><small>Experience</small><b>Banking Operations Analyst · HCL Technologies</b></div>
+    <div class="hl"><small>Daily results at HCL</small><b>40+ transactions a day · 99%+ accuracy · Emerging Performer</b></div>
+    <div class="hl"><small>Main project</small><b>CardShield 360 — credit card data analysis</b></div>
   </section>
 
 
@@ -1565,35 +1726,35 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
       <div>
         <span class="section-num">02 · My main project</span>
         <h2 class="section-title">CardShield <em>360</em></h2>
-        <p class="section-sub"><b>Problem:</b> Card fraud and customer disputes need to be found early, before losses grow.<br><b>What I built:</b> CardShield 360 analyses credit card transaction data to spot unusual patterns. It supports transaction monitoring and dispute review.<br><b>Tools I used:</b> Python, Google Colab, Kaggle, GitHub, and Streamlit.</p>
+        <p class="section-sub"><b>Problem:</b> Card fraud and customer disputes must be identified early to limit losses.<br><b>What I built:</b> CardShield 360, which analyzes credit card transaction data to identify unusual patterns and support transaction monitoring and dispute review.<br><b>Tools used:</b> Python, Google Colab, Kaggle, GitHub, and Streamlit.</p>
       </div>
-      <button type="button" class="btn btn-primary" data-play-chapter="2"><span aria-hidden="true">▶</span> Watch the CardShield 360 part of my video</button>
+      <button type="button" class="btn btn-primary" data-play-chapter="2"><span aria-hidden="true">▶</span> Watch the CardShield 360 chapter</button>
     </div>
     <ol class="case-flow">
-      <li><span class="step-num">1</span><b>Kaggle — get the data</b><small>I used credit card transaction data from Kaggle.</small></li>
-      <li><span class="step-num">2</span><b>Python in Google Colab — analyse</b><small>I cleaned the data and studied transaction patterns using Pandas, NumPy, and scikit-learn.</small></li>
-      <li><span class="step-num">3</span><b>GitHub — save the work</b><small>I saved the code and project notes on GitHub so the work can be reviewed.</small></li>
-      <li><span class="step-num">4</span><b>Streamlit — show the results</b><small>I built a dashboard so a team can view the patterns and results clearly.</small></li>
+      <li><span class="step-num">1</span><b>Kaggle — Source the data</b><small>I sourced credit card transaction data from Kaggle.</small></li>
+      <li><span class="step-num">2</span><b>Python in Google Colab — Analyze</b><small>I cleaned the data and analyzed transaction patterns with Pandas, NumPy, and scikit-learn.</small></li>
+      <li><span class="step-num">3</span><b>GitHub — Document the work</b><small>I stored the code and project notes on GitHub for review.</small></li>
+      <li><span class="step-num">4</span><b>Streamlit — Present the results</b><small>I built a dashboard so teams can view patterns and results clearly.</small></li>
     </ol>
     <div class="case-grid">
       <article class="case-card">
         <h3>Why I built this project</h3>
-        <p>In my HCL job, I handled real card exceptions and disputes. In CardShield 360, I used data analysis to study the same type of problem: <b>how can unusual card transactions be spotted early?</b> This connects my operations experience with my data skills.</p>
+        <p>At HCL Technologies, I handled real card exceptions and disputes. With CardShield 360, I applied data analysis to the same challenge: <b>how can unusual card transactions be identified earlier?</b> The project connects my operations experience with my data skills.</p>
       </article>
       <article class="case-card">
-        <h3>Tools and skills this project shows</h3>
+        <h3>Tools and skills demonstrated</h3>
         <div class="case-chips"><span>Python</span><span>Pandas</span><span>NumPy</span><span>scikit-learn</span><span>Power BI</span><span>Advanced Excel</span><span>TSYS</span><span>TASCA</span><span>UI/UX Design</span></div>
-        <p class="case-note">This project shows that I can clean and analyse data in Python, look for unusual transaction patterns, check financial data carefully, and present results in a clear dashboard. I also use Excel Pivot Tables and VLOOKUP to track transactions. I am now learning <b>Artificial Intelligence &amp; Machine Learning — Edunet Foundation (2026)</b>, so I can analyse transaction data better and support fraud detection, building on CardShield 360.</p>
+        <p class="case-note">This project demonstrates my ability to clean and analyze data in Python, identify unusual transaction patterns, validate financial data carefully, and present results in a clear dashboard. I also use Excel PivotTables and VLOOKUP to track transactions. I am now learning <b>Artificial Intelligence &amp; Machine Learning with Edunet Foundation (2026)</b> to strengthen my transaction analysis and fraud-detection skills, building on CardShield 360.</p>
       </article>
     </div>
     <article class="case-card" style="margin-top:12px" aria-label="My research interest">
       <h3>My research interest</h3>
-      <p><b>Research thesis in preparation: Cryptography applied to Credit Card Security and Fraud Prevention.</b> In simple words, I am studying how cryptography protects card data and helps prevent fraud. <b>Future goal: PhD research in this area.</b></p>
+      <p><b>Research thesis in preparation: Cryptography Applied to Credit Card Security and Fraud Prevention.</b> I am studying how cryptography protects card data and helps prevent fraud. <b>Long-term goal: PhD research in this area.</b></p>
     </article>
     <div class="showcase" aria-label="CardShield 360 product showcase">
       <article class="show-card">
-        <h3>Example: CardShield 360 on a phone</h3>
-        <p>This example design shows the most important information first: what is normal, what needs review, and what may be a risk.</p>
+        <h3>CardShield 360 — Phone view (example)</h3>
+        <p>This example puts the most important information first: what is normal, what needs review, and what may be a risk.</p>
         <div class="phone" aria-hidden="true">
           <div class="phone-notch"></div>
           <div class="phone-head">CardShield 360</div>
@@ -1616,8 +1777,8 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
         <span class="illustrative">Example design — not live data</span>
       </article>
       <article class="show-card">
-        <h3>Example: CardShield 360 on a computer</h3>
-        <p>This example Streamlit dashboard shows trend and volume charts. The charts help a card team see changes over time.</p>
+        <h3>CardShield 360 — Desktop dashboard (example)</h3>
+        <p>This example Streamlit dashboard presents trend and volume charts, helping a card team see changes over time.</p>
         <div class="browser" aria-hidden="true">
           <div class="browser-bar"><i style="background:#c05b3c"></i><i style="background:#c39a5b"></i><i style="background:#2e9e7b"></i><span class="url">cardshield-360 · dashboard</span></div>
           <div class="browser-body">
@@ -1648,7 +1809,7 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
       <span class="cert-mark" aria-hidden="true">✦</span>
       <div>
         <b>UI/UX Certification — FITA Institute (2025)</b>
-        <p>I learned to design dashboards that are clear and easy to use. I used this learning in the CardShield 360 dashboard and in this portfolio.</p>
+        <p>I apply this training to design clear, easy-to-use dashboards, including CardShield 360 and this portfolio.</p>
       </div>
     </div>
   </section>
@@ -1658,14 +1819,14 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
     <div class="mkt-head">
       <div>
         <span class="section-num">03 · Stock and market charts</span><h3>How I read stock and market charts</h3>
-        <p class="mkt-sub">This matters to a card team because card spending, disputes, and fraud risk also change over time — reading charts helps me spot those changes early.</p>
+        <p class="mkt-sub">This matters to a card team because spending, disputes, and fraud risk change over time; reading charts helps me identify those changes early.</p>
       </div>
       <span class="mkt-note">Example charts — not live market data</span>
     </div>
     <div class="mkt-grid">
       <div class="mkt-panel">
         <h4>Trend chart</h4>
-        <p>This shows whether values are rising or falling over time, and where the direction changes.</p>
+        <p>Shows whether values are rising or falling over time, and where the direction changes.</p>
         <svg viewBox="0 0 360 170" role="img" aria-label="Illustrative animated line chart of a rising market trend">
           <g class="mkt-gridline"><line x1="34" y1="24" x2="348" y2="24"/><line x1="34" y1="64" x2="348" y2="64"/><line x1="34" y1="104" x2="348" y2="104"/><line x1="34" y1="144" x2="348" y2="144"/></g>
           <path class="chart-area" d="M38 132 L84 112 L124 122 L168 88 L208 98 L250 62 L292 72 L336 34 L336 144 L38 144 Z" fill="rgba(195,154,91,.3)"/>
@@ -1676,7 +1837,7 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
       </div>
       <div class="mkt-panel">
         <h4>Candlestick chart</h4>
-        <p>Each candle shows the opening, highest, lowest, and closing price for a day.</p>
+        <p>Each candle shows a day’s opening, highest, lowest, and closing prices.</p>
         <svg viewBox="0 0 240 170" role="img" aria-label="Illustrative animated candlestick chart">
           <g class="mkt-gridline"><line x1="10" y1="34" x2="230" y2="34"/><line x1="10" y1="84" x2="230" y2="84"/><line x1="10" y1="134" x2="230" y2="134"/></g>
           <g class="candle" style="animation-delay:.05s"><line x1="34" y1="96" x2="34" y2="142" stroke="#2e9e7b" stroke-width="2"/><rect x="25" y="106" width="18" height="26" rx="3" fill="#2e9e7b"/></g>
@@ -1689,7 +1850,7 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
       </div>
       <div class="mkt-panel">
         <h4>Volume chart</h4>
-        <p>This shows how much activity happened each day, including the busiest days a team must prepare for.</p>
+        <p>Shows daily activity levels, including the busiest days a team must prepare for.</p>
         <svg viewBox="0 0 240 170" role="img" aria-label="Illustrative animated bar chart of daily volume">
           <g class="mkt-gridline"><line x1="10" y1="34" x2="230" y2="34"/><line x1="10" y1="84" x2="230" y2="84"/><line x1="10" y1="144" x2="230" y2="144"/></g>
           <rect class="bar" style="animation-delay:.05s" x="24" y="96" width="22" height="48" rx="4" fill="#d9bd93"/>
@@ -1709,40 +1870,40 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
     <div class="news-head">
       <div>
         <span class="section-num">04 · Recent news</span><h3>Recent news about card fraud and disputes</h3>
-        <p class="news-sub">These recent news stories show why card monitoring and fast dispute handling are important. Under each story, I explain in one sentence how it connects to CardShield 360.</p>
+        <p class="news-sub">These stories show why continuous card monitoring and prompt dispute handling matter. Each includes a brief note on its relevance to CardShield 360.</p>
       </div>
       <span class="news-checked">Sources checked on 24 December 2026</span>
     </div>
     <div class="news-grid">
       <article class="news-card">
         <div class="news-meta"><span class="news-date">21 Dec 2026</span><span class="news-source">Moneycontrol · RBI data in Lok Sabha</span></div>
-        <h4>5.85 lakh digital banking fraud cases were reported in five years</h4>
-        <p>Banks and All India Financial Institutions reported 5,85,749 digital banking fraud cases between FY22 and FY26. The cases included credit cards, debit cards, internet banking, and digital payments, with losses of ₹499.93 crore. This is RBI data shared in the Lok Sabha.</p>
-        <div class="news-linkto"><b>Why this matters for CardShield 360</b>Fraud is a large problem, so card transactions must be monitored continuously to find unusual activity early.</div>
+        <h4>More than 585,000 digital banking fraud cases reported in five years</h4>
+        <p>Banks and All India Financial Institutions reported 585,749 digital banking fraud cases between FY22 and FY26, covering credit cards, debit cards, internet banking, and digital payments, with losses of ₹499.93 crore. Source: RBI data shared in the Lok Sabha.</p>
+        <div class="news-linkto"><b>Why this matters for CardShield 360</b>At this scale, card transactions must be monitored continuously so unusual activity is identified early.</div>
         <a class="news-read" href="https://www.moneycontrol.com/news/business/personal-finance/digital-banking-fraud-5-85-lakh-cases-reported-in-five-years-losses-at-around-rs-500-crore-14108534.html" target="_blank" rel="noopener">Read the full news article ↗</a>
       </article>
 
       <article class="news-card">
         <div class="news-meta"><span class="news-date">Nov–Dec 2026</span><span class="news-source">Moneycontrol · RBI</span></div>
         <h4>RBI proposes a Stop Switch and a Trusted Person safeguard</h4>
-        <p>On 23 November 2026, the RBI proposed new customer safety controls, including a Stop Switch and a Trusted Person option. Separate revised rules from 1 January 2027 aim to make banks handle fraud complaints faster.</p>
-        <div class="news-linkto"><b>Why this matters for CardShield 360</b>Customers need disputes and fraud complaints handled quickly, which is the same type of work I did at HCL Technologies.</div>
+        <p>On 23 November 2026, the RBI proposed new customer safety controls, including a Stop Switch and a Trusted Person option. Separate revised rules, effective 1 January 2027, are intended to ensure faster handling of fraud complaints.</p>
+        <div class="news-linkto"><b>Why this matters for CardShield 360</b>Customers need disputes and fraud complaints handled promptly — the same type of work I did at HCL Technologies.</div>
         <a class="news-read" href="https://www.moneycontrol.com/news/business/personal-finance/digital-banking-fraud-5-85-lakh-cases-reported-in-five-years-losses-at-around-rs-500-crore-14108534.html" target="_blank" rel="noopener">Read the full news article ↗</a>
       </article>
 
       <article class="news-card">
         <div class="news-meta"><span class="news-date">9–10 Dec 2026</span><span class="news-source">Mollie · NVIDIA Chopper</span></div>
-        <h4>An AI model found 27% more card fraud without blocking more good payments</h4>
-        <p>Mollie’s Chopper AI model found 27% more card fraud than standard systems. It did not increase false declines (good payments wrongly blocked). The model studies sequences of up to 512 checkout payments at a time.</p>
-        <div class="news-linkto"><b>Why this matters for CardShield 360</b>Looking at patterns across many transactions, not only one transaction, helps a card team find fraud earlier.</div>
+        <h4>AI model detects 27% more card fraud without blocking more legitimate payments</h4>
+        <p>Mollie’s Chopper AI model detected 27% more card fraud than standard systems, without increasing false declines — legitimate payments wrongly blocked. The model analyzes sequences of up to 512 checkout payments at a time.</p>
+        <div class="news-linkto"><b>Why this matters for CardShield 360</b>Analyzing patterns across many transactions, rather than one at a time, helps a card team detect fraud earlier.</div>
         <a class="news-read" href="https://ncfacanada.org/mollie-chopper-ai-card-fraud/" target="_blank" rel="noopener">Read the full news article ↗</a>
       </article>
 
       <article class="news-card">
         <div class="news-meta"><span class="news-date">24 Oct 2026</span><span class="news-source">Visa Compelling Evidence 3.0</span></div>
-        <h4>Visa allows more evidence in online card fraud disputes</h4>
-        <p>Under Visa Compelling Evidence 3.0, a dispute for a card-not-present purchase (for example, an online purchase) can use earlier purchases as evidence. Details such as IP address, device, and address are matched.</p>
-        <div class="news-linkto"><b>Why this matters for CardShield 360</b>Checking a customer’s past transactions and matching the evidence is important work in dispute review.</div>
+        <h4>Visa expands the evidence allowed in online card fraud disputes</h4>
+        <p>Under Visa Compelling Evidence 3.0, a dispute involving a card-not-present purchase, such as an online purchase, may use evidence from earlier purchases. Details including IP address, device information, and address are matched.</p>
+        <div class="news-linkto"><b>Why this matters for CardShield 360</b>Reviewing a customer’s past transactions and matching the evidence are essential parts of dispute review.</div>
         <a class="news-read" href="https://www.merchantfraudjournal.com/visa-compelling-evidence-3-0-now-counts-purchases-at-other-merchants-in-fraud-disputes/" target="_blank" rel="noopener">Read the full news article ↗</a>
       </article>
     </div>
@@ -1753,38 +1914,38 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
     <div class="section-head">
       <span class="section-num">05 · My history</span>
       <h2 class="section-title">My education and <em>work history</em></h2>
-      <p class="section-sub">This timeline shows my path in order: mathematics studies, banking operations work, and professional certificates.</p>
+      <p class="section-sub">My path from mathematics to banking operations, professional certification, and AI/ML learning.</p>
     </div>
     <ol class="tl">
       <li><div class="tl-card">
         <span class="tl-year">2023</span>
         <b>MSc Mathematics</b>
-        <p>Anna Adarsh College for Women, Chennai. I studied statistics, logic, and problem-solving. Before this, I completed a BSc in Mathematics in 2021 and won 3rd place in Reverse Coding at IIT Madras.</p>
+        <p>Anna Adarsh College for Women, Chennai. My studies covered statistics, logic, and problem-solving. I previously completed a BSc in Mathematics (2021) and placed third in Reverse Coding at IIT Madras.</p>
       </div></li>
       <li><div class="tl-card">
         <span class="tl-year">2024</span>
         <b>Banking Operations Analyst — HCL Technologies, Chennai</b>
-        <p>From February to September 2024, I handled 40+ transactions every day with over 99% accuracy. My work included credit card processing, reconciliation, exceptions, and disputes. I received the Emerging Performer award for the Bank of Ireland process.</p>
+        <p>From February to September 2024, I processed 40+ credit card transactions a day with 99%+ accuracy. My responsibilities included payment verification, reconciliation, exception investigation, and dispute support. I received the Emerging Performer award for the Bank of Ireland process.</p>
       </div></li>
       <li><div class="tl-card">
         <span class="tl-year">2025</span>
         <b>Certified Investment Banking Operations — Imarticus Learning</b>
-        <p>I completed formal training in how investment banking operations work. This supports my practical card operations experience.</p>
+        <p>Formal training in investment banking operations, complementing my hands-on card operations experience.</p>
       </div></li>
       <li><div class="tl-card">
         <span class="tl-year">2025</span>
-        <b>UI/UX Certification — FITA Institute (2025)</b>
-        <p>I learned to design clear, easy-to-use dashboards. I used this learning in CardShield 360 and in this portfolio.</p>
+        <b>UI/UX Certification — FITA Institute</b>
+        <p>Training in designing clear, easy-to-use dashboards, applied in CardShield 360 and this portfolio.</p>
       </div></li>
       <li><div class="tl-card">
         <span class="tl-year">2026</span>
-        <b>Artificial Intelligence &amp; Machine Learning — Edunet Foundation (2026)</b>
-        <p>I am learning AI and machine learning with Python, Pandas, NumPy and scikit-learn. In simple words, I am learning how to analyse transaction data and support fraud detection — the same idea behind my CardShield 360 project.</p>
+        <b>Artificial Intelligence &amp; Machine Learning — Edunet Foundation</b>
+        <p>I am learning to apply Python, Pandas, NumPy, and scikit-learn to transaction analysis and fraud detection, building directly on CardShield 360.</p>
       </div></li>
       <li><div class="tl-card">
         <span class="tl-year">Future</span>
-        <b>Research thesis in preparation — Cryptography applied to Credit Card Security and Fraud Prevention</b>
-        <p>I am studying how cryptography protects card data and helps prevent fraud. <b>Future goal: PhD research in this area.</b></p>
+        <b>Research thesis in preparation</b>
+        <p><b>Cryptography Applied to Credit Card Security and Fraud Prevention.</b> I am studying how cryptography protects card data and helps prevent fraud. <b>Long-term goal: PhD research in this area.</b></p>
       </div></li>
     </ol>
   </section>
@@ -1792,30 +1953,30 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
   <!-- ================= BELOW THE PLAYER ================= -->
   <div class="grid">
     <section class="card">
-      <h3>Why I am a good fit for credit card and business analyst roles</h3>
-      <p>I bring <b>both operations experience and data skills</b>. For 9 months at HCL Technologies, I verified payments, reconciled accounts, and resolved exceptions and disputes on credit card transactions. I also have an MSc in Mathematics and built CardShield 360 in Python, using Kaggle data, Google Colab, GitHub, and a Streamlit dashboard.</p>
-      <p>This means I understand what a card transaction problem means in daily banking work, and I can also analyse the data behind the problem.</p>
-      <p>I am also learning <b>Artificial Intelligence &amp; Machine Learning — Edunet Foundation (2026)</b>. This helps me analyse transaction data and support fraud detection, linking directly to CardShield 360.</p>
-      <p><b>Research thesis in preparation: Cryptography applied to Credit Card Security and Fraud Prevention.</b> I am studying how cryptography protects card data and helps prevent fraud. <b>Future goal: PhD research in this area.</b></p>
+      <h3>Why I am a strong fit for Credit Card Analyst and Business Analyst roles</h3>
+      <p>I bring <b>both operations experience and data skills</b>. As a Banking Operations Analyst at HCL Technologies, I handled 40+ credit card transactions a day with 99%+ accuracy — verifying payments, reconciling accounts, and resolving exceptions and disputes — and received the Emerging Performer award. I also hold an MSc in Mathematics and built CardShield 360 in Python, using Kaggle data, Google Colab, GitHub, and a Streamlit dashboard.</p>
+      <p>I therefore understand card transaction problems from daily banking operations, and I can analyze the data behind them.</p>
+      <p>I am also learning <b>Artificial Intelligence &amp; Machine Learning with Edunet Foundation (2026)</b>, strengthening my transaction analysis and fraud-detection skills and building directly on CardShield 360.</p>
+      <p><b>Research thesis in preparation: Cryptography Applied to Credit Card Security and Fraud Prevention.</b> I am studying how cryptography protects card data and helps prevent fraud. <b>Long-term goal: PhD research in this area.</b></p>
     </section>
 
     <aside class="card">
       <h3>Key facts about me</h3>
       <ul class="facts">
-        <li><span>Where I live</span><b>Chennai, India</b></li>
-        <li><span>Roles I am looking for</span><b>Credit Card Analyst · Business Analyst</b></li>
-        <li><span>Type of company</span><b>Leading global bank · credit cards</b></li>
-        <li><span>Work experience</span><b>9 months at HCL Technologies (Feb–Sep 2024)</b></li>
-        <li><span>Daily work and accuracy</span><b>40+ transactions a day · over 99% accuracy</b></li>
-        <li><span>My main project</span><b>CardShield 360 — credit card data analysis</b></li>
-        <li><span>My certificates</span><b>Certified Investment Banking Operations — Imarticus Learning (2025) · UI/UX Certification — FITA Institute (2025) · Artificial Intelligence &amp; Machine Learning — Edunet Foundation (2026)</b></li>
-        <li><span>Tools I use</span><b>TSYS · Advanced Excel · Python · Power BI · Google Colab · Streamlit · GitHub · Kaggle</b></li>
-        <li><span>Languages I speak</span><b>English (TOEFL iBT 112/120) · Tamil</b></li>
-        <li><span>Research thesis in preparation</span><b>Cryptography applied to Credit Card Security and Fraud Prevention</b></li>
-        <li><span>Future goal</span><b>PhD research in this area</b></li>
-        <li><span>My phone</span><b><a href="tel:+916369678993">Phone: +91 63696 78993</a></b></li>
-        <li><span>My email</span><b><a href="mailto:archusairam18@gmail.com">archusairam18@gmail.com</a></b></li>
-        <li><span>My LinkedIn</span><b><a href="https://www.linkedin.com/in/archans1620" target="_blank" rel="noopener">archans1620</a></b></li>
+        <li><span>Location</span><b>Chennai, India</b></li>
+        <li><span>Target roles</span><b>Credit Card Analyst · Business Analyst</b></li>
+        <li><span>Target employer</span><b>A leading global bank (credit cards)</b></li>
+        <li><span>Experience</span><b>Banking Operations Analyst, HCL Technologies</b></li>
+        <li><span>Daily results</span><b>40+ transactions a day · 99%+ accuracy · Emerging Performer award</b></li>
+        <li><span>Main project</span><b>CardShield 360 — credit card data analysis</b></li>
+        <li><span>Certifications &amp; learning</span><b>Certified Investment Banking Operations — Imarticus Learning (2025) · UI/UX Certification — FITA Institute (2025) · Artificial Intelligence &amp; Machine Learning — Edunet Foundation (2026)</b></li>
+        <li><span>Tools</span><b>TSYS · Advanced Excel · Python · Power BI · Google Colab · Streamlit · GitHub · Kaggle</b></li>
+        <li><span>Languages</span><b>English (TOEFL iBT 112/120) · Tamil</b></li>
+        <li><span>Research in preparation</span><b>Cryptography Applied to Credit Card Security and Fraud Prevention</b></li>
+        <li><span>Long-term goal</span><b>PhD research in this area</b></li>
+        <li><span>Phone</span><b><a href="tel:+916369678993">+91 63696 78993</a></b></li>
+        <li><span>Email</span><b><a href="mailto:archusairam18@gmail.com">archusairam18@gmail.com</a></b></li>
+        <li><span>LinkedIn</span><b><a href="https://www.linkedin.com/in/archans1620" target="_blank" rel="noopener">archans1620</a></b></li>
       </ul>
     </aside>
   </div>
@@ -1823,20 +1984,20 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
 
   <!-- ================= CONTACT ================= -->
   <section class="contact" id="contact" aria-label="Contact Archana Swaminathan">
-    <span class="section-num light">06 · Contact me</span>
-    <h2>Please contact me about<br><em>a suitable role.</em></h2>
-    <p>I am Archana Swaminathan from Chennai. I have 9 months of banking operations experience at HCL Technologies, an MSc in Mathematics (2023), and a credit card data project called CardShield 360. I am looking for a Credit Card Analyst or Business Analyst role at a leading global bank.</p>
+    <span class="section-num light">06 · Contact</span>
+    <h2>Let’s discuss<br><em>a suitable role.</em></h2>
+    <p>I am Archana Swaminathan, a Banking Operations Analyst from Chennai with experience at HCL Technologies, where I handled 40+ credit card transactions a day with 99%+ accuracy and received the Emerging Performer award. With an MSc in Mathematics (2023) and my CardShield 360 project, I am seeking a Credit Card Analyst or Business Analyst role at a leading global bank.</p>
     <div class="contact-ctas">
-      <a class="btn btn-primary" href="tel:+916369678993">Phone: +91 63696 78993</a>
-      <a class="btn btn-ghost light" href="mailto:archusairam18@gmail.com">Email me: archusairam18@gmail.com</a>
-      <a class="btn btn-ghost light" href="https://www.linkedin.com/in/archans1620" target="_blank" rel="noopener">View my LinkedIn profile</a>
+      <a class="btn btn-primary" href="tel:+916369678993">Call +91 63696 78993</a>
+      <a class="btn btn-ghost light" href="mailto:archusairam18@gmail.com">Email archusairam18@gmail.com</a>
+      <a class="btn btn-ghost light" href="https://www.linkedin.com/in/archans1620" target="_blank" rel="noopener">View LinkedIn profile</a>
       <button type="button" class="btn btn-text light" data-watch>▶ Watch my 1-minute portfolio</button>
     </div>
   </section>
 
   <footer>
     <span>Archana Swaminathan · Chennai · Banking Operations Analyst · Open to Credit Card Analyst and Business Analyst roles</span>
-    <span><a href="mailto:archusairam18@gmail.com">Email me</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/archans1620" target="_blank" rel="noopener">View my LinkedIn</a></span>
+    <span><a href="mailto:archusairam18@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/archans1620" target="_blank" rel="noopener">LinkedIn</a></span>
   </footer>
 </div>
 
@@ -1862,29 +2023,30 @@ body.black-mode .rec-item{background:#161616;border-color:rgba(255,255,255,.2)}
   var chapName = document.getElementById('chapName');
   var chaptersNav = document.getElementById('chapters');
 
-  /* Scene plan for the 57.8s narration (v2). Chapter and caption times are
-     the real sentence timings in the recording, scaled if the loaded
-     duration differs slightly. Captions are the exact spoken words. */
-  var BASE = 57.8;
+  /* Scene plan for the 55.0s female-voice narration. Chapter and caption
+     times are the sentence timings in this recording (chapter starts from
+     the pauses between sentences), scaled if the loaded duration differs
+     slightly. Captions are the exact spoken words. */
+  var BASE = 55.0;
   var plan = [
     { name:'Profile', start:0, captions:[
-      {t:0,    text:'Meet Archana Swaminathan,'},
-      {t:2.09, text:'a banking operations analyst from Chennai with an MSc in Mathematics.'} ] },
-    { name:'HCL Experience', start:7.22, captions:[
-      {t:7.22,  text:'At HCL Technologies, she processed and verified credit card transactions, reconciled accounts,'},
-      {t:13.9,  text:'investigated exceptions, and supported dispute handling.'},
-      {t:17.89, text:'Handling more than 40 transactions a day with over 99% accuracy.'} ] },
-    { name:'CardShield 360', start:23.73, captions:[
-      {t:23.73, text:'Her project, CardShield 360,'},
-      {t:26.39, text:'analyzes card transaction data with Python, Google Colab, Kaggle, GitHub, and Streamlit'},
-      {t:32.77, text:'to spot unusual patterns and support fraud monitoring.'} ] },
-    { name:'AI/ML & Research', start:36.73, captions:[
-      {t:36.73, text:'She is also learning artificial intelligence and machine learning and preparing a research'},
-      {t:41.8,  text:'thesis on cryptography for credit card security and fraud prevention.'} ] },
-    { name:'Certifications', start:46.72, captions:[
-      {t:46.72, text:'With certified investment banking operations and UI/UX training,'} ] },
-    { name:'Contact', start:51.44, captions:[
-      {t:51.44, text:'Archana is ready for credit card analyst and business analyst roles at a leading global bank.'} ] }
+      {t:0,   text:'Meet Archana Swaminathan,'},
+      {t:1.9, text:'a banking operations analyst from Chennai with an MSc in Mathematics.'} ] },
+    { name:'HCL Experience', start:6.59, captions:[
+      {t:6.59,  text:'At HCL Technologies, she processed and verified credit card transactions, reconciled accounts,'},
+      {t:12.75, text:'investigated exceptions, and supported dispute handling.'},
+      {t:16.28, text:'Handling more than 40 transactions a day with over 99% accuracy.'} ] },
+    { name:'CardShield 360', start:21.81, captions:[
+      {t:21.81, text:'Her project, CardShield 360,'},
+      {t:24.31, text:'analyzes card transaction data with Python, Google Colab, Kaggle, GitHub, and Streamlit'},
+      {t:30.73, text:'to spot unusual patterns and support fraud monitoring.'} ] },
+    { name:'AI/ML & Research', start:34.72, captions:[
+      {t:34.72, text:'She is also learning artificial intelligence and machine learning and preparing a research'},
+      {t:39.7,  text:'thesis on cryptography for credit card security and fraud prevention.'} ] },
+    { name:'Certifications', start:44.54, captions:[
+      {t:44.54, text:'With certified investment banking operations and UI/UX training,'} ] },
+    { name:'Contact', start:49.0, captions:[
+      {t:49.0, text:'Archana is ready for credit card analyst and business analyst roles at a leading global bank.'} ] }
   ];
   var duration = BASE;
   var starts = [];
